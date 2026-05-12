@@ -1,0 +1,8 @@
+node_modules/
+.env
+.baileys_auth/
+print_fallback.log
+build/
+dist/
+*.log
+.DS_Store
